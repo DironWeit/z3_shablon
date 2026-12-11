@@ -1,3 +1,3 @@
 #!/bin/sh
 [ -d .mvn ] || mvn wrapper:wrapper
-./mvnw test -DsiteUrl=https://test-webapp.nntc.nnov.ru -DsiteLogin=admin -DsitePassword=12345 -DisHeadlessMode=true
+./mvnw test -siteUrl=https://test-webapp.nntc.nnov.ru -siteLogin=admin -sitePassword=12345 -isHeadlessMode=true
